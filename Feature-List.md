@@ -17,3 +17,8 @@ Welcome to the Bumblr Feature List!
 * Authorized users should be able to like a post. (POST /posts/:postId/likes/new)
 * Authorized users should be able to unlike a post. (DELETE /likes/:likeId)
 
+# Follows
+* Authorized users should be able to view who they follow. (GET /current/follows)
+* Authorized users should be able to view who follows them. (GET /current/followers)
+* Authorized users should be able to follow another user. (POST /current/follows/new)
+* Authorized users should be able to unfollow another user. (DELETE /current/follows/:followId)
