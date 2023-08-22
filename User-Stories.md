@@ -7,7 +7,7 @@
   * I would like to be informed on what information was invalid and be able to re-input valid information.
 
 ## Log In ##
-* As an unregistered user, I want to be able sign up for the site via a log in form.
+* As an unauthorized user, I want to be able sign up for the site via a log in form.
   * When on the log in form:
     * I want to be able to enter valid credentials on a clearly laid out form.
     * After a successful login, I want to be able to access the site's functionality.
@@ -22,3 +22,11 @@
 * As a logged in user, I want to be able to logout via an easy to find log out button
   * While on any page I want to be able to logout
   * After logging out I want to be redirected to a landing page or home page
+
+## List of Posts ##
+* As a site visitor, I want to be able to see a column of posts
+  * with the poster's username, post details, tags, and notes
+* As an authenticated user, I want to be able to see a column of posts from those that I follow
+  * with their username on their posts, as well as the post details, tags, and notes
+
+## View Post Details ##
