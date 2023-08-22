@@ -7,10 +7,10 @@ Welcome to the Bumblr Feature List!
 * Authorized users should be able to delete their posts. (DELETE /posts/:postId)
 
 # Notes
-* Any user should be able to view all notes on a post. (GET /posts/:postId/comments)
-* Authorized users should be able to create a note on a post. (POST /posts/:postId/comments/new)
-* Authorized users should be able to update their note on a post. (PUT /comments/:commentId)
-* Authorized users should be able to delete their note from a post. (DELETE /comments/:commentId)
+* Any user should be able to view all notes on a post. (GET /posts/:postId/notes)
+* Authorized users should be able to create a note on a post. (POST /posts/:postId/note/new)
+* Authorized users should be able to update their note on a post. (PUT /notes/:noteId)
+* Authorized users should be able to delete their note from a post. (DELETE /notes/:noteId)
 
 # Likes
 * Any user should be able to view the likes on a post. (GET /posts/:postId/likes)
