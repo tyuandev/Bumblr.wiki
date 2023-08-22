@@ -2,7 +2,7 @@ Welcome to the Bumblr Feature List!
 
 # Posts
 * Any user should be able to view all posts. (GET /posts)
-* Authorized users should be able to create posts. (POST /posts/new)
+* Authorized users should be able to create a specific type of post (Text, Image, Quote). (POST /posts/new)
 * Authorized users should be able to update their posts. (PUT /posts/:postId)
 * Authorized users should be able to delete their posts. (DELETE /posts/:postId)
 
