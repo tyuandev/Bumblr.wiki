@@ -1,3 +1,4 @@
+```js
 store = {
   session: {
     currentUser: {
@@ -36,3 +37,4 @@ store = {
     optionalOrderedList: [],
   },
 };
+```
