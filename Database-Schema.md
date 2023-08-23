@@ -1,2 +1,1 @@
-
-![Untitled (2)](https://github.com/thomasyuan478/Bumblr/assets/130687121/665663e9-0631-4908-9224-eb3106b8fcfc)
+![Untitled (3)](https://github.com/thomasyuan478/Bumblr/assets/130687121/b0852ea4-7fc0-4cbe-a9ec-8a8a9a51677a)
