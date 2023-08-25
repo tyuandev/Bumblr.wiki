@@ -10,19 +10,19 @@ store = {
     },
   },
   users: {
-    userId: {
+    [ userId: {
       userData,
       followers: [user_id],
       posts: [posts_id],
-    },
+    } ],
   },
   posts: {
-    allPosts: {
+    allPosts:[ {
       [postId]: {
         postData,
         notes: [notesId],
         likes,
-      },
+      } ],
       optionalOrderedList: [],
     },
   },
