@@ -8,14 +8,23 @@ store = {
   users: {
     allUsers: [ userId: {
       userData,
-      posts: [posts_id],
+      posts: [
+        postsData: {
+          likes,
+          notes
+        },
+      ]
     } ],
     singleUser: {
       userData,
-      follows,
-      likes,
-      following,
-      posts
+      follows: [user_ids],
+      likes: [posts: [
+        postData: {
+          likes,
+          notes
+      }]],
+      following: [user_ids],
+      posts : [posts]
     }
   },
   posts: {
