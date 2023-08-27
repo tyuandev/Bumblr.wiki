@@ -3,21 +3,23 @@ store = {
   session: {
     currentUser: {
       userData,
-      followers: [user_ids],
-      following: [user_ids],
-      likes: [post_Id],
-      posts: [post_Id],
     },
   },
   users: {
-    [ userId: {
+    allUsers: [ userId: {
       userData,
-      followers: [user_id],
       posts: [posts_id],
     } ],
+    singleUser: {
+      userData,
+      follows,
+      likes,
+      following,
+      posts
+    }
   },
   posts: {
-    allPosts:[ {
+    allPosts:[
       [postId]: {
         postData,
         notes: [notesId],
@@ -25,7 +27,6 @@ store = {
       } ],
       optionalOrderedList: [],
     },
-  },
   notes: {
     allNotes: {
       [notesId]: {
@@ -35,6 +36,6 @@ store = {
       },
     },
     optionalOrderedList: [],
-  },
-};
+  }
+}
 ```
